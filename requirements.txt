@@ -1,0 +1,9 @@
+# Version ranges are chosen so that a fresh Colab session keeps its preinstalled numpy/scipy/pandas/matplotlib.
+# Exact versions used for the reference run are in requirements-lock.txt.
+numpy>=2.0,<3
+scipy>=1.13,<2
+pandas>=2.2,<4
+matplotlib>=3.8,<4
+sympy>=1.12,<2
+iapws==1.5.5
+pytest>=8,<10
