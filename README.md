@@ -1,6 +1,6 @@
 # Thermal-hydraulic design of a VVER-TOI core
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/vvertoi-thermal-hydraulics/blob/main/lecture.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/davronbektemirov/vvertoi-thermal-hydraulics/blob/main/lecture.ipynb)
 
 One-hour notebook lecture (Scientific Programming for Physics, final assignment, Route A). It rebuilds, in Python, the
 thermophysical calculation of the course project *Design of a nuclear power unit with VVER-TOI reactor*: turbine-cycle
